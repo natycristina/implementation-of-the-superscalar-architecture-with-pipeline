@@ -1,0 +1,33 @@
+00500113 //addi x2, x0, 5 
+00C00193 //addi x3, x0, 12
+FF718393 //addi x7, x3, -9 
+0023E233 //or   x4, x7, x2
+0041F2B3 //and  x5, x3, x4
+0071F313 //andi x6, x3, 7
+04629463 //bne x5, x6, end  
+004282B3 //add  x5, x5, x4 
+04728063 //beq  x5, x7, end
+0041A233 //slt  x4, x3, x4
+00020463 //beq  x4, x0, around
+00000293 //addi x5, x0, 0
+//around:
+0023A233 //slt  x4, x7, x2
+005203B3 //add  x7, x4, x5
+402383B3 //sub  x7, x7, x2
+0083E393 //ori x7, x7, 8
+0071AA23 //sw   x7, 20(x3)        # mem[12 + 20] = mem[32] = 15 ?
+02002103 //lw   x2, 32(x0)        # x2 = mem[32] = 15 ?
+005104B3 //add  x9, x2, x5        # x9 = x2 + x5 = 15 + 11 = 26
+0054C4B3 //xor x9, x9, x5         # x9 = x9 ^ x5 = 26 ^ 11 = 17 (11010 ^ 01011 = 10001)
+0014C493 //xori x9, x9, 1         # x9 = x9 ^ 1 = 17 ^ 1 = 16 (10001 ^ 00001 = 10000)
+00449533 //sll x10, x9, x4        # x10 = 16 << 1 = 32 (se x9 = 16 e x4 = 1)
+008002EF //jal  x5, end           # x5 = PC+4 (salva retorno) e pula para "end"
+00100113 //addi x2, x0, 1         # não executa (foi pulado)
+00500093 //addi x1, x0, 5         # x1 = x0 + 5 = 5
+00910133 //add  x2, x2, x9        # x2 = 15 + 16 = 31
+02710133 //mul  x2, x2, x7        # x2 = 31 * 15 = 465
+02114133 //div x2, x2, x1         # x2 = 345 / 5 = 93
+00914663 //blt x2, x9, done       # 69 < 16 ? NÃO
+0020D463 //bge x1, x2, done       # 5 >= 69 ? NÃO
+0221A023 //sw   x2, 0x20(x3)      # mem[x3 + 32] = mem[12 + 32] = mem[44] = 93 ?
+00210063 //beq  x2, x2, done      # loop infinito (x2 sempre == x2)

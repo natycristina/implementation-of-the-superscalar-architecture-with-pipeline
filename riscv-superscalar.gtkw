@@ -1,0 +1,100 @@
+[*]
+[*] GTKWave Analyzer v3.3.100 (w)1999-2019 BSI
+[*] Tue Mar 10 01:29:15 2026
+[*]
+[dumpfile] "C:\Users\Fabio Furlan\Documents\IC-2025\Marcio-IcarusVerilog\RISC-V-Superscalar - Pipeline\riscv-superscalar.vcd"
+[dumpfile_mtime] "Tue Mar 10 01:19:56 2026"
+[dumpfile_size] 36529
+[savefile] "C:\Users\Fabio Furlan\Documents\IC-2025\Marcio-IcarusVerilog\RISC-V-Superscalar - Pipeline\riscv-superscalar.gtkw"
+[timestart] 64
+[size] 871 696
+[pos] 485 -1
+*-4.000000 82 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_top_dual.
+[treeopen] tb_top_dual.dut.
+[treeopen] tb_top_dual.dut.cpu.
+[treeopen] tb_top_dual.dut.cpu.dp.
+[sst_width] 252
+[signals_width] 205
+[sst_expanded] 1
+[sst_vpaned_height] 272
+@28
+tb_top_dual.dut.reset
+tb_top_dual.dut.clk
+@24
+tb_top_dual.dut.PC[31:0]
+@22
+tb_top_dual.dut.Instr0[31:0]
+tb_top_dual.dut.Instr1[31:0]
+@420
+tb_top_dual.dut.cpu.dp.PCF[31:0]
+@22
+tb_top_dual.dut.cpu.dp.Instr0F[31:0]
+tb_top_dual.dut.cpu.dp.Instr1F[31:0]
+tb_top_dual.dut.cpu.dp.Instr0D[31:0]
+tb_top_dual.dut.cpu.dp.Instr1D[31:0]
+tb_top_dual.dut.cpu.dp.ext0.instr[31:7]
+@28
+tb_top_dual.dut.cpu.dp.ext0.immsrc[1:0]
+@420
+tb_top_dual.dut.cpu.dp.ext0.immext[31:0]
+@22
+tb_top_dual.dut.cpu.dp.ext1.instr[31:7]
+@28
+tb_top_dual.dut.cpu.dp.ext1.immsrc[1:0]
+@420
+tb_top_dual.dut.cpu.dp.ext1.immext[31:0]
+tb_top_dual.dut.cpu.dp.RD0_1D[31:0]
+tb_top_dual.dut.cpu.dp.RD0_2D[31:0]
+tb_top_dual.dut.cpu.dp.RD1_1D[31:0]
+tb_top_dual.dut.cpu.dp.RD1_2D[31:0]
+tb_top_dual.dut.cpu.dp.SrcA0[31:0]
+tb_top_dual.dut.cpu.dp.SrcA1[31:0]
+tb_top_dual.dut.cpu.dp.SrcB0[31:0]
+tb_top_dual.dut.cpu.dp.SrcB1[31:0]
+@22
+tb_top_dual.dut.cpu.dp.rs0_2E[4:0]
+@28
+tb_top_dual.dut.cpu.dp.RegWriteW0
+tb_top_dual.dut.cpu.dp.RegWriteW1
+@420
+tb_top_dual.dut.cpu.dp.rd0E[4:0]
+tb_top_dual.dut.cpu.dp.rd1E[4:0]
+tb_top_dual.dut.cpu.dp.ALUResult0E[31:0]
+tb_top_dual.dut.cpu.dp.ALUResult1E[31:0]
+@28
+tb_top_dual.dut.cpu.dp.ForwardA0[2:0]
+tb_top_dual.dut.cpu.dp.ForwardB0[2:0]
+tb_top_dual.dut.cpu.dp.RegWriteM0
+@420
+tb_top_dual.dut.cpu.dp.ALUResultM0[31:0]
+@421
+tb_top_dual.dut.cpu.dp.ALUResultM1[31:0]
+@28
+tb_top_dual.dut.cpu.dp.MemWrite0M
+tb_top_dual.dut.cpu.dp.MemWrite1M
+@420
+tb_top_dual.dut.cpu.dp.rdM0[4:0]
+tb_top_dual.dut.cpu.dp.rdM1[4:0]
+tb_top_dual.dut.cpu.dp.RegWriteM0
+tb_top_dual.dut.cpu.dp.RegWriteM1
+tb_top_dual.dut.cpu.dp.ResultW0[31:0]
+tb_top_dual.dut.cpu.dp.ResultW1[31:0]
+tb_top_dual.dut.cpu.dp.rdW0[4:0]
+tb_top_dual.dut.cpu.dp.rdW1[4:0]
+@28
+tb_top_dual.dut.cpu.dp.RegWriteW0
+tb_top_dual.dut.cpu.dp.RegWriteW1
+@420
+tb_top_dual.dut.cpu.dp.WriteData0E[31:0]
+tb_top_dual.dut.cpu.dp.WriteData1E[31:0]
+tb_top_dual.dut.cpu.dp.WriteData0M[31:0]
+tb_top_dual.dut.cpu.dp.WriteData1M[31:0]
+tb_top_dual.dut.cpu.dp.ReadData0M[31:0]
+tb_top_dual.dut.cpu.dp.ReadData1M[31:0]
+tb_top_dual.dut.cpu.dp.ReadData0W[31:0]
+tb_top_dual.dut.cpu.dp.ReadData1W[31:0]
+tb_top_dual.dut.cpu.dp.RD0_2D[31:0]
+tb_top_dual.dut.cpu.dp.RD1_2D[31:0]
+[pattern_trace] 1
+[pattern_trace] 0
